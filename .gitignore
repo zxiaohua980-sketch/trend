@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Large files
+*.parquet
+*.feather
+*.h5
+*.pickle
+*.db
+
+# MT5 raw data
+data/raw/
+*.fxt
+*.hst
+
+# Temp outputs
+output/temp/
+output/cache/
+output/charts/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Huge CSVs (raw data, not summary)
+research_output/full_tick_data/
+research_output/*_raw.csv
+research_output/*_processed.csv
+research_output/*_trades.csv
+research_output/execution_analysis.csv
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+.env
+.env.local
+*.log
+
+# Claude memory & settings
+.claude/

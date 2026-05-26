@@ -1,0 +1,4 @@
+label,total_trades,winning_trades,losing_trades,win_rate,net_r,avg_r,avg_win_r,avg_loss_r,profit_factor,max_drawdown_r,runner_trades,runner_contribution_r,runner_pct
+BASELINE,111,61,50,0.5495,-0.5117,-0.0046,0.9654,-1.188,0.9914,-12.2142,39,-5.8137,0.3514
+FILTERED,28,13,15,0.4643,-5.9372,-0.212,1.207,-1.4419,0.7255,-9.6534,4,-4.6419,0.1429
+DELTA,-83,-48,-35,-0.0852,-5.4255,-0.2074,0.2416,-0.2539,-0.2659,2.5608,-35,1.1718,-0.2085

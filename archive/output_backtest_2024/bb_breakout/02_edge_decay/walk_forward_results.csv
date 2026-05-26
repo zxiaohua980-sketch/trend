@@ -1,0 +1,6 @@
+version,in_sample_trades,in_sample_wr,in_sample_net_r,oos_trades,oos_wr,oos_net_r
+A,8,0.5,0.0,0,0,0
+B,16,0.5,0.0,0,0,0
+C,8,0.5,0.0,0,0,0
+D,8,0.625,0.5,0,0,0
+E,8,0.5,0.0,0,0,0

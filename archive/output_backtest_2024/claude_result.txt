@@ -1,0 +1,7 @@
+Hey! I'm ready to help you with software engineering tasks. I can see you're set up with:
+
+- **Windows 11** environment (but I'll use Unix syntax in bash)
+- Access to various tools and skills for coding, planning, configuration, and more
+- A git-ready workspace
+
+What would you like to work on? Whether it's debugging code, implementing features, refactoring, setting up configurations, or anything else—just let me know what you're tackling.

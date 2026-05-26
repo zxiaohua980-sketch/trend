@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-05-26T07:02:00.844303",
+  "total_symbols_analyzed": 2,
+  "symbols": [
+    "EURUSD",
+    "USDCAD"
+  ],
+  "average_metrics": {
+    "avg_win_rate_delta": 0.06271036818529446,
+    "avg_pf_delta": 0.11454967073405364,
+    "avg_gt_3r_freq_delta": 0,
+    "avg_gt_5r_freq_delta": 0
+  },
+  "robustness_summary": {
+    "avg_monte_carlo_p_value": 1.0,
+    "all_mc_significant": true,
+    "avg_bootstrap_positive_pct": 0
+  }
+}

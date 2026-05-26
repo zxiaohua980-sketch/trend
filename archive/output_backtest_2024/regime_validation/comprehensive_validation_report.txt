@@ -1,0 +1,26 @@
+EURUSD COMPRESSION REGIME - COMPREHENSIVE STATISTICAL VALIDATION
+======================================================================
+
+KEY QUESTIONS ANSWERED:
+----------------------------------------------------------------------
+
+A. IS COMPRESSION REGIME EFFECT STATISTICALLY DURABLE?
+   P(positive expectancy): 35.1%
+   Bootstrap 95% CI: [-0.0008, +0.0005]
+   VERDICT: NO - Effect is NOT stable
+
+B. MONOTONIC RELATIONSHIP BETWEEN COMPRESSION AND PERFORMANCE?
+   See detailed percentile analysis below
+
+C. ROBUSTNESS UNDER MONTE CARLO RANDOMIZATION?
+   Ruin probability: 0.0%
+   VERDICT: YES - Strategy is robust to trade order
+
+D. SHOULD THIS ENTER FORMAL STRATEGY INTEGRATION?
+   RECOMMENDATION: NO or CONDITIONAL - Needs more validation
+
+E. BEST USE CASE FOR THIS SIGNAL?
+   Baseline PF: 1.28
+   Compressed PF: 0.86
+   Recommendation: VOLATILITY REGIME VARIABLE - Monitor only
+

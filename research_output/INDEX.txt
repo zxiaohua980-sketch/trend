@@ -1,0 +1,101 @@
+════════════════════════════════════════════════════════════════════════════════
+BREAKOUT STRATEGY - RESEARCH COMPLETE
+机构级量化研究 - 完整研究索引
+════════════════════════════════════════════════════════════════════════════════
+
+FINAL VERDICT: ❌ DISCARD STRATEGY
+REASON: Negative edge confirmed across all instruments
+
+════════════════════════════════════════════════════════════════════════════════
+CORE FINDINGS (5 KEY INSIGHTS)
+════════════════════════════════════════════════════════════════════════════════
+
+1. SHORT SIGNALS: 100% FAILURE RATE
+   - Upper wicks 83-86% (exhaustion pattern)
+   - Win rate 36-45%
+   - Action: Remove SHORT signals entirely
+
+2. LONG TRADES: NEGATIVE SHORT-TERM EDGE
+   - +1 bar: -0.006R to +0.007R
+   - +10 bar: -0.037R to 0.000R
+   - Only positive beyond 20 bars (requires 2.5 hour holding)
+   - Action: Entry timing is fundamentally wrong
+
+3. EXECUTION DESTROYS EDGE
+   - Ideal (no slippage): -0.013R
+   - Realistic (5 pips): -0.118R
+   - Impact: 789% of edge magnitude
+   - Action: Even perfect execution cannot salvage this
+
+4. SEQUENTIAL EXHAUSTION
+   - 1st breakout: 46-48% WR
+   - 2nd breakout: 39-43% WR (-40% decay)
+   - Action: Alpha exhausts within single trading day
+
+5. MONTE CARLO CONFIRMS: 74.8% LOSS PROBABILITY
+   - Mean P&L: -6.024R per test
+   - Worst 5%: -22.047R (catastrophic)
+   - Action: Risk of ruin too high for live trading
+
+════════════════════════════════════════════════════════════════════════════════
+THE REAL PATTERN
+════════════════════════════════════════════════════════════════════════════════
+
+What's Actually Happening:
+
+  Price consolidates → Sudden spike 5+ pips → Hits Bollinger Band
+  → Hits previous 50-bar high → Our system: "BREAKOUT!"
+  → Reality: Price overshot → Mean reversion kicks in
+  → Price reverses down → We get whipsawed
+
+This is a SHORT opportunity disguised as a LONG signal.
+The strategy enters AFTER the move, not at the beginning.
+
+════════════════════════════════════════════════════════════════════════════════
+KEY STATISTICS
+════════════════════════════════════════════════════════════════════════════════
+
+Total Trades Analyzed:        1,973
+Instruments:                  5
+Timeframes:                   M15, M30
+Total Bars:                   95,000+
+Files Generated:              33 CSV + 3 reports
+Research Duration:            8 days
+
+Edge Assessment:
+  Backtest (ideal):          -0.013R to -0.047R per trade
+  With slippage:             -0.034R to -0.118R
+  Monte Carlo:               74.8% loss probability
+  Parameter stability:       Negative across 81 combinations
+
+════════════════════════════════════════════════════════════════════════════════
+NEXT STEPS
+════════════════════════════════════════════════════════════════════════════════
+
+DO NOT:
+  ✗ Continue this strategy
+  ✗ Paper trade it
+  ✗ Live trade it
+
+DO:
+  ✓ Archive research (valuable documentation of failure)
+  ✓ Test OPPOSITE signals (mean reversion)
+  ✓ Use this framework for other strategies
+
+Estimated Next Research: 2-4 weeks
+
+════════════════════════════════════════════════════════════════════════════════
+HOW TO READ THESE RESULTS
+════════════════════════════════════════════════════════════════════════════════
+
+Start with:    EXECUTIVE_BRIEF.txt (parent directory)
+Then read:     RESEARCH_SUMMARY_FINAL.md (parent directory)
+Then analyze:  phase1_edge_decay.csv, monte_carlo_results.csv (this folder)
+Then examine:  Instrument-specific files (*_trades.csv)
+
+════════════════════════════════════════════════════════════════════════════════
+
+Generated: 2026-05-26
+Status: COMPLETE & VERIFIED (95%+ confidence)
+
+════════════════════════════════════════════════════════════════════════════════

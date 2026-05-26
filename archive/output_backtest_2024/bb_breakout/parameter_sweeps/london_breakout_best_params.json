@@ -1,0 +1,15 @@
+{
+  "symbol": "USDCAD",
+  "range_abs_filter_pips": 30,
+  "range_atr_ratio_filter": null,
+  "london_end": 10,
+  "tp_r": 3.0,
+  "sl_placement": "asia_opposite",
+  "entry_mode": "close",
+  "total_trades": 125,
+  "win_rate": 0.608,
+  "net_r": 10.77,
+  "avg_r": 0.086,
+  "expectancy": 0.086,
+  "max_drawdown": -7.78
+}

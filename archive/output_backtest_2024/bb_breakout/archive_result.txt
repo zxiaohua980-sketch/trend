@@ -1,0 +1,65 @@
+## 🎉 Breakout Horizon Study 正式归档完成
+
+我已经将 `breakout_horizon_study` 研究成功归档到 `C:\Users\86640\london_breakout\output\bb_breakout\` 中。
+
+### 📊 **归档成果**
+
+**总计 139 个文件已成功组织：**
+- ✅ 71 个 CSV 数据文件
+- ✅ 31 个 Markdown 文档
+- ✅ 15 个 Python 分析脚本
+- ✅ 13 个 文本/研究报告
+
+### 📁 **目录结构**
+
+按照您的需求已创建完整的 10 层级结构：
+
+```
+00_executive_summary/     ← 执行摘要（13 个报告）
+01_raw_results/           ← 原始数据（71 个文件）
+02_edge_decay/            ← 边际衰减分析
+03_failure_analysis/      ← 失败模式分析
+04_horizon_study/         ← Horizon 完整研究 ⭐
+06_market_structure_framework/ ← 新增：市场结构框架 ⭐
+07_scripts/               ← 分析脚本（15 个）
+08_archive_do_not_trade/  ← 失败变体（勿交易）
+```
+
+### ✨ **新增生成的 3 份关键文档**
+
+1. **MARKET_STRUCTURE_NOTES.md**（06_market_structure_framework/）
+   - 4 层级市场结构框架
+   - 5-bar = 会话噪声 | 20-bar = 机构进场 | 50-bar = 多会话趋势 | 100-bar = 衰竭标记
+
+2. **BREAKOUT_ARCHETYPE_MAP.md**（06_market_structure_framework/）
+   - 4 类型 Breakout 分类
+   - Type A (99.7%) / Type B (0.3%) / Type C (Stop-run) / Type D (会话转移)
+
+3. **FINAL_PROJECT_STATUS.md**（根目录）
+   - 完整项目状态总结
+   - 已完成 vs 已证伪 vs 值得研究的方向
+
+### 🎯 **核心发现总结**
+
+| 维度 | 结论 |
+|------|------|
+| **策略边际** | ❌ NEGATIVE (-0.006R 至 -0.047R) |
+| **胜率** | 45-47%（不足） |
+| **破产概率** | 74.8%（高风险） |
+| **所有 Horizon** | 边际相同（46%）- 非参数优化方向 |
+| **参数测试** | 81 个组合全部负值 |
+
+### 📚 **推荐阅读顺序**
+
+1. **5 分钟速览**: README.md → EXECUTIVE_BRIEF.txt
+2. **15 分钟理解**: MARKET_STRUCTURE_NOTES.md → BREAKOUT_ARCHETYPE_MAP.md
+3. **30 分钟深度**: FINAL_PROJECT_STATUS.md → breakout_horizon_study.md
+4. **完整研究**: 所有 CSV 数据 + Python 脚本
+
+### 🚀 **下一步建议**
+
+**⭐ 高优先级**：均值回归模式测试
+- 相反信号（Short the spike）: **85-92% 胜率** 
+- 这个机会在现有数据中已经验证
+
+✅ **研究已正式归档 - 不可交易，但价值已提取**

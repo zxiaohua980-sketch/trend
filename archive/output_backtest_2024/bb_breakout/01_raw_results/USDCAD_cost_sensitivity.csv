@@ -1,0 +1,5 @@
+cost_label,total_spread_slippage,total_trades,net_r,win_rate,avg_r
+Current (3pips),3.0,125,10.7655,0.608,0.0861
+Cost +0.2pips (3.2),3.2,125,9.4818,0.6,0.0759
+Cost +0.5pips (3.5),3.5,125,7.5562,0.592,0.0604
+Cost +1.0pips (4.0),4.0,125,4.2977,0.568,0.0344

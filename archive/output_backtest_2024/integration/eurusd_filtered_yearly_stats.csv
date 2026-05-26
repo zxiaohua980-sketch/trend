@@ -1,0 +1,4 @@
+label,total_trades,winning_trades,losing_trades,win_rate,net_r,avg_r,avg_win_r,avg_loss_r,profit_factor,max_drawdown_r,runner_trades,runner_contribution_r,runner_pct,year
+FILTERED_2024,14,7,7,0.5,-2.3027,-0.1645,1.0789,-1.4079,0.7663,-5.5605,3,-3.0488,0.2143,2024
+FILTERED_2025,11,4,7,0.3636,-4.867,-0.4425,1.3833,-1.4858,0.532,-6.3393,1,-1.5931,0.0909,2025
+FILTERED_2026,3,2,1,0.6667,1.2326,0.4109,1.3026,-1.3727,1.898,-1.3727,0,0.0,0.0,2026

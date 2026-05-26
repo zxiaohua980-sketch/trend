@@ -1,0 +1,167 @@
+{
+  "summary": {
+    "total_combinations": 108,
+    "profitable_combinations": 22,
+    "profitable_rate": 0.2037037037037037,
+    "avg_net_r": -6.68,
+    "median_net_r": -4.5,
+    "best_net_r": 10.77,
+    "worst_net_r": -50.52,
+    "std_net_r": 11.42,
+    "avg_win_rate": 0.5376,
+    "avg_expectancy": -0.04
+  },
+  "trades": {
+    "total_trades": 125,
+    "winning_trades": 76,
+    "losing_trades": 49,
+    "break_even": 0,
+    "win_rate": 0.608,
+    "avg_winner": 0.771,
+    "avg_loser": -0.976,
+    "profit_factor": 1.225,
+    "false_breakout_count": 52,
+    "false_breakout_rate": 0.416,
+    "avg_mae_pips": 23.04,
+    "avg_mfe_pips": 20.33
+  },
+  "by_symbol": {
+    "EURUSD": {
+      "combinations_tested": 27,
+      "best_net_r": 8.48,
+      "best_params": {
+        "range_abs_pips": 40,
+        "london_end": 8,
+        "tp_r": 2.0
+      },
+      "avg_net_r": -15.81,
+      "profitable_rate": 0.2222
+    },
+    "GBPUSD": {
+      "combinations_tested": 27,
+      "best_net_r": -0.28,
+      "best_params": {
+        "range_abs_pips": 50,
+        "london_end": 9,
+        "tp_r": 3.0
+      },
+      "avg_net_r": -6.68,
+      "profitable_rate": 0.0
+    },
+    "AUDUSD": {
+      "combinations_tested": 27,
+      "best_net_r": 0.55,
+      "best_params": {
+        "range_abs_pips": 40,
+        "london_end": 8,
+        "tp_r": 1.5
+      },
+      "avg_net_r": -4.97,
+      "profitable_rate": 0.0741
+    },
+    "USDCAD": {
+      "combinations_tested": 27,
+      "best_net_r": 10.77,
+      "best_params": {
+        "range_abs_pips": 30,
+        "london_end": 10,
+        "tp_r": 3.0
+      },
+      "avg_net_r": 0.72,
+      "profitable_rate": 0.5185
+    }
+  },
+  "parameter_sensitivity": {
+    "range_abs_filter_pips": {
+      "30": {
+        "mean": -9.98,
+        "median": -7.865,
+        "std": 13.958,
+        "count": 36
+      },
+      "40": {
+        "mean": -5.804,
+        "median": -4.985,
+        "std": 10.227,
+        "count": 36
+      },
+      "50": {
+        "mean": -4.268,
+        "median": -2.805,
+        "std": 9.025,
+        "count": 36
+      }
+    },
+    "london_end": {
+      "8": {
+        "mean": -2.246,
+        "median": -3.295,
+        "std": 4.111,
+        "count": 36
+      },
+      "9": {
+        "mean": -5.711,
+        "median": -5.465,
+        "std": 6.262,
+        "count": 36
+      },
+      "10": {
+        "mean": -12.095,
+        "median": -6.32,
+        "std": 17.07,
+        "count": 36
+      }
+    },
+    "tp_r": {
+      "1.5": {
+        "mean": -6.694,
+        "median": -4.205,
+        "std": 12.049,
+        "count": 36
+      },
+      "2.0": {
+        "mean": -6.739,
+        "median": -5.415,
+        "std": 10.92,
+        "count": 36
+      },
+      "3.0": {
+        "mean": -6.619,
+        "median": -4.56,
+        "std": 11.593,
+        "count": 36
+      }
+    }
+  },
+  "robustness": {
+    "profitable_combinations": 22,
+    "total_combinations": 108,
+    "profitable_rate": 0.2037,
+    "mean_profitability": -6.68,
+    "parameter_stability": {
+      "range_30_pips": 0.1667,
+      "range_40_pips": 0.2222,
+      "range_50_pips": 0.2222
+    }
+  },
+  "recommendations": {
+    "best_configuration": {
+      "symbol": "USDCAD",
+      "range_abs_filter_pips": 30,
+      "london_end": 10,
+      "tp_r": 3.0,
+      "net_r": 10.77,
+      "win_rate": 0.608
+    },
+    "next_steps": [
+      "Test this configuration on out-of-sample data (newer data not used in optimization)",
+      "Verify that the edge persists across different time periods",
+      "Consider reducing leverage to match risk management profile",
+      "Monitor false breakout rate - currently high (>40%)",
+      "Test combination with other confirmation filters (volume, momentum)"
+    ],
+    "warnings": [
+      "False breakout rate is high (41.6%) - consider adding confirmation filters"
+    ]
+  }
+}

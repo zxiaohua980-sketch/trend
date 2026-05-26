@@ -1,0 +1,36 @@
+======================================================================
+EURUSD COMPRESSION REGIME EFFECT - FINAL STATISTICAL VALIDATION
+======================================================================
+Date: 2026-05-26 07:01:27
+
+A. COMPRESSION REGIME EFFECT STATISTICALLY DURABLE?
+----------------------------------------------------------------------
+Bootstrap P(expectancy > 0): 81.9%
+Bootstrap 95% CI: [-0.000505, +0.001399]
+Compressed WR Delta: +16.88%
+Compressed PF Delta: +0.459
+VERDICT: LIKELY YES - Moderate statistical support
+
+B. MONOTONIC RELATIONSHIP (compression severity vs performance)?
+----------------------------------------------------------------------
+See compression_percentile_monotonicity analysis below
+
+C. ROBUSTNESS UNDER MONTE CARLO RANDOMIZATION?
+----------------------------------------------------------------------
+Ruin probability: 0.0%
+VERDICT: YES ✓ - Robust to trade sequencing
+
+D. SHOULD ENTER FORMAL STRATEGY INTEGRATION?
+----------------------------------------------------------------------
+RECOMMENDATION: CONDITIONAL - Needs refinement
+
+E. BEST USE CASE FOR THIS SIGNAL?
+----------------------------------------------------------------------
+Baseline PF: 1.071
+Compressed PF: 1.529
+Recommendation: HARD FILTER (entry requirement)
+
+
+======================================================================
+DETAILED RESULTS FOLLOW
+======================================================================

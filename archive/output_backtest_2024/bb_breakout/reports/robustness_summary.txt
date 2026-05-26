@@ -1,0 +1,63 @@
+================================================================================
+LONDON ASIAN RANGE COMPRESSION BREAKOUT - ROBUSTNESS ANALYSIS
+================================================================================
+
+OVERVIEW
+----------------------------------------
+Total parameter combinations tested: 18
+Combinations with net_r > 0: 4 (22.2%)
+Combinations with expectancy > 0: 4 (22.2%)
+
+PROFITABILITY DISTRIBUTION
+----------------------------------------
+Average net_r (all combinations): -15.57R
+Median net_r: -8.92R
+Best net_r: 8.48R
+Worst net_r: -50.52R
+Std deviation: 18.95R
+
+WIN RATE ANALYSIS
+----------------------------------------
+Average win rate: 51.89%
+Median win rate: 52.35%
+Max win rate: 57.52%
+Min win rate: 45.82%
+
+TRADE VOLUME ANALYSIS
+----------------------------------------
+Average trades per combination: 198.1
+Median trades per combination: 206
+Max trades in a combination: 312
+Min trades in a combination: 95
+
+RISK-ADJUSTED RETURNS
+----------------------------------------
+Average profit factor: 0.90
+Median profit factor: 0.90
+Average expectancy: -0.058R
+Median expectancy: -0.050R
+
+PARAMETER STABILITY (Net R by parameter value)
+----------------------------------------
+
+london_end:
+  8: avg=3.00R, std=4.87, n=6
+  9: avg=-11.11R, std=7.27, n=6
+  10: avg=-38.61R, std=8.34, n=6
+
+tp_r:
+  1.5: avg=-17.80R, std=19.58, n=9
+  2.0: avg=-13.35R, std=19.19, n=9
+
+sl_placement:
+  asia_opposite: avg=-15.57R, std=18.95, n=18
+
+================================================================================
+STATISTICAL SIGNIFICANCE
+----------------------------------------
+% of combinations with positive net_r: 22.2%
+Mean expectancy across all combinations: -0.058R per trade
+✗ NO POSITIVE EXPECTANCY found
+  The strategy appears to lack statistical edge.
+
+================================================================================
